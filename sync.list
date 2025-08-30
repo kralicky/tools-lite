@@ -45,6 +45,7 @@
 + internal/xcontext/***
 + internal/gopathwalk/***
 + internal/fuzzy/***
++ internal/fakenet/***
 + internal/stdlib/***
 + internal/typeparams/
 - internal/typeparams/enabled_go117.go
